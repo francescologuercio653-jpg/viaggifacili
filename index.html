@@ -5,28 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PartiFacile Luxury</title>
 <style>
-:root{--nero:#0a0a0c;--pan:#16161d;--oro:#c9a227;--oro2:#e8c766;--testo:#f2ead8;--grigio:#a79f8d;--bordo:#35322a;--verde:#46b873;--rosso:#e05a4e}
+:root{--pan:rgba(14,14,18,.88);--oro:#c9a227;--oro2:#e8c766;--testo:#f2ead8;--grigio:#cfc7b4;--bordo:#4a463a;--verde:#46b873;--rosso:#e05a4e}
 *{box-sizing:border-box}
-body{margin:0;font-family:Georgia,serif;font-size:18px;line-height:1.55;color:var(--testo);background:radial-gradient(900px 450px at 50% -100px,#2a2410,var(--nero))}
-header{padding:42px 20px 28px;text-align:center;border-bottom:1px solid var(--bordo)}
-.marchio{letter-spacing:6px;font-size:13px;color:var(--oro);text-transform:uppercase}
-h1{margin:8px 0;font-size:44px;font-weight:normal;color:var(--oro2)}
-header p{margin:0;color:var(--grigio);font-style:italic}
-.container{max-width:1060px;margin:0 auto;padding:22px 14px 70px}
-.pannello{background:var(--pan);border:1px solid var(--oro);border-radius:18px;padding:22px;margin-bottom:26px}
+body{margin:0;font-family:Georgia,serif;font-size:18px;line-height:1.55;color:var(--testo);
+background:linear-gradient(rgba(5,10,14,.72),rgba(5,10,14,.85)),url("https://loremflickr.com/1600/1000/maldives,island,aerial?lock=99") center/cover fixed no-repeat #06222b}
+header{padding:52px 20px 34px;text-align:center}
+.marchio{letter-spacing:6px;font-size:13px;color:var(--oro2);text-transform:uppercase;text-shadow:0 2px 10px #000}
+h1{margin:8px 0;font-size:52px;font-weight:normal;color:var(--oro2);text-shadow:0 3px 18px #000}
+header p{margin:0;color:#fff;font-style:italic;font-size:20px;text-shadow:0 2px 10px #000}
+.container{max-width:1060px;margin:0 auto;padding:10px 14px 70px}
+.pannello{background:var(--pan);backdrop-filter:blur(6px);border:1px solid var(--oro);border-radius:18px;padding:22px;margin-bottom:26px;box-shadow:0 14px 44px rgba(0,0,0,.65)}
 .pannello h2{margin:0 0 16px;font-weight:normal;color:var(--oro2)}
 .griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:15px}
-label{display:block;font-size:14px;letter-spacing:1px;text-transform:uppercase;color:var(--oro);margin-bottom:6px}
-input,select{width:100%;padding:13px;font-size:18px;font-family:inherit;color:var(--testo);background:#0e0e11;border:1px solid var(--bordo);border-radius:10px}
+label{display:block;font-size:14px;letter-spacing:1px;text-transform:uppercase;color:var(--oro2);margin-bottom:6px}
+input,select{width:100%;padding:13px;font-size:18px;font-family:inherit;color:var(--testo);background:rgba(8,8,11,.92);border:1px solid var(--bordo);border-radius:10px}
 .stepper{display:flex;align-items:center;gap:10px}
-.stepper button{width:50px;height:50px;font-size:25px;padding:0;background:#0e0e11;color:var(--oro2);border:1px solid var(--oro);border-radius:10px}
+.stepper button{width:50px;height:50px;font-size:25px;padding:0;background:rgba(8,8,11,.92);color:var(--oro2);border:1px solid var(--oro);border-radius:10px}
 .stepper output{flex:1;text-align:center;font-size:24px;color:var(--oro2)}
 button{cursor:pointer;border-radius:10px;font-family:inherit;font-size:19px;padding:15px 22px}
 .btn-cerca{width:100%;margin-top:20px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;color:#141005;background:linear-gradient(180deg,var(--oro2),var(--oro));border:none}
-h2.ris{font-weight:normal;color:var(--oro2)}
-.card{background:var(--pan);border:1px solid var(--bordo);border-radius:18px;padding:21px;margin-bottom:17px;overflow:hidden}
-.card.top{border-color:var(--oro);box-shadow:0 0 0 1px var(--oro)}
-.foto{width:calc(100% + 42px);margin:-21px -21px 16px;height:240px;object-fit:cover;display:block;border-bottom:1px solid var(--oro)}
+h2.ris{font-weight:normal;color:#fff;text-shadow:0 2px 12px #000}
+.card{background:var(--pan);backdrop-filter:blur(6px);border:1px solid var(--bordo);border-radius:18px;padding:21px;margin-bottom:17px;overflow:hidden;box-shadow:0 12px 36px rgba(0,0,0,.55)}
+.card.top{border-color:var(--oro);box-shadow:0 0 0 1px var(--oro),0 12px 36px rgba(0,0,0,.55)}
+.foto{width:calc(100% + 42px);margin:-21px -21px 16px;height:250px;object-fit:cover;display:block;border-bottom:1px solid var(--oro)}
 .badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;letter-spacing:1px;text-transform:uppercase;margin:0 7px 11px 0;border:1px solid var(--bordo);color:var(--grigio)}
 .b-oro{border-color:var(--oro);color:var(--oro2)}
 .b-ok{border-color:var(--verde);color:var(--verde)}
@@ -35,13 +36,13 @@ h2.ris{font-weight:normal;color:var(--oro2)}
 @media(max-width:720px){.corpo{grid-template-columns:1fr}}
 .titolo{margin:0 0 4px;font-size:29px;font-weight:normal;color:var(--oro2)}
 .riga{margin:5px 0;color:var(--grigio)}
-.volo{background:#0e0e11;border-left:3px solid var(--oro);padding:11px 14px;border-radius:0 10px 10px 0;margin:13px 0}
-.hotel{display:flex;gap:14px;align-items:center;background:#0e0e11;border:1px solid var(--bordo);border-radius:12px;padding:12px;margin:13px 0}
+.volo{background:rgba(8,8,11,.92);border-left:3px solid var(--oro);padding:11px 14px;border-radius:0 10px 10px 0;margin:13px 0}
+.hotel{display:flex;gap:14px;align-items:center;background:rgba(8,8,11,.92);border:1px solid var(--bordo);border-radius:12px;padding:12px;margin:13px 0}
 .hotel img{width:110px;height:82px;object-fit:cover;border-radius:9px;border:1px solid var(--oro)}
 .hotel strong{color:var(--oro2);font-size:20px}
 .stelle{color:var(--oro2);letter-spacing:2px}
 .voto{display:inline-block;background:var(--oro);color:#141005;font-weight:bold;border-radius:7px;padding:2px 9px}
-.confronto{background:#0e0e11;border:1px solid var(--bordo);border-radius:12px;padding:13px 15px;margin:13px 0}
+.confronto{background:rgba(8,8,11,.92);border:1px solid var(--bordo);border-radius:12px;padding:13px 15px;margin:13px 0}
 .confronto div{display:flex;justify-content:space-between;padding:4px 0;color:var(--grigio)}
 .confronto .noi{color:var(--oro2);font-weight:bold;border-top:1px solid var(--bordo);margin-top:6px;padding-top:9px}
 .risparmio{color:var(--verde);font-weight:bold;font-size:20px}
@@ -50,7 +51,7 @@ h2.ris{font-weight:normal;color:var(--oro2)}
 .prezzo{font-size:37px;color:var(--oro2)}
 .piccolo{font-size:15px;color:var(--grigio)}
 .btn-det{background:transparent;color:var(--oro2);border:1px solid var(--oro);width:100%;margin-top:11px}
-dialog{max-width:670px;width:94%;background:var(--pan);color:var(--testo);border:1px solid var(--oro);border-radius:18px;padding:23px;font-size:18px;max-height:88vh;overflow:auto}
+dialog{max-width:670px;width:94%;background:#141419;color:var(--testo);border:1px solid var(--oro);border-radius:18px;padding:23px;font-size:18px;max-height:88vh;overflow:auto}
 dialog::backdrop{background:rgba(0,0,0,.82)}
 dialog h2,dialog h3{font-weight:normal;color:var(--oro2)}
 .galleria{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:13px 0}
@@ -74,7 +75,7 @@ td:last-child{text-align:right}
 <h2>Organizza il viaggio</h2>
 <div class="griglia">
 <div><label>Parti da</label><select id="partenza"><option>Pisa</option><option>Firenze</option><option>Bologna</option><option>Milano</option><option>Roma</option><option>Napoli</option><option>Torino</option><option>Venezia</option></select></div>
-<div><label>Dove vuoi andare? Qualsiasi città</label><input id="dest" list="citta" placeholder="Es. Tokyo, Parigi, New York..."><datalist id="citta"></datalist></div>
+<div><label>Dove vuoi andare? Qualsiasi città</label><input id="dest" list="citta" placeholder="Es. Tokyo, Parigi, Maldive..."><datalist id="citta"></datalist></div>
 <div><label>Data di partenza</label><input type="date" id="data"></div>
 <div><label>Quante notti?</label><select id="notti"></select></div>
 <div><label>Quante persone?</label><div class="stepper"><button type="button" id="meno">−</button><output id="persone">2</output><button type="button" id="piu">+</button></div></div>
@@ -92,6 +93,7 @@ td:last-child{text-align:right}
 <dialog id="modale"><div id="contenuto"></div><button class="btn-chiudi" id="btnChiudi">Ho capito, chiudi</button></dialog>
 <script>
 const CITTA=[
+["Maldive","Oceano Indiano",420,260,0,"10h 30m","maldives,island",["Isola privata e laguna turchese","Snorkeling con tartarughe e mante","Banco di sabbia al tramonto","Crociera con i delfini","Spa sul mare","Cena sulla spiaggia","Immersioni sulla barriera corallina"]],
 ["Roma","Italia",55,78,34,"1h 05m","rome,colosseum",["Colosseo e Fori Imperiali","Musei Vaticani e San Pietro","Fontana di Trevi e Pantheon","Trastevere la sera","Villa Borghese","Ostia Antica","Tivoli e Villa d'Este"]],
 ["Palermo","Italia",65,62,29,"1h 20m","palermo,sicily",["Mercato di Ballarò","Cattedrale e Palazzo dei Normanni","Spiaggia di Mondello","Monreale","Cefalù","Riserva dello Zingaro","Erice"]],
 ["Napoli","Italia",50,58,28,"1h 10m","naples,italy",["Centro storico e pizza storica","Lungomare e Castel dell'Ovo","Pompei","Costiera Amalfitana","Capri in traghetto","Museo Archeologico","Reggia di Caserta"]],
@@ -108,129 +110,4 @@ const CITTA=[
 ["Budapest","Ungheria",66,59,26,"1h 45m","budapest,parliament",["Parlamento e Danubio","Terme Széchenyi","Castello di Buda","Bastione dei Pescatori","Mercato Centrale","Crociera serale","Szentendre"]],
 ["Atene","Grecia",92,71,30,"2h 10m","athens,acropolis",["Acropoli e Partenone","Museo dell'Acropoli","Plaka","Capo Sunio","Riviera ateniese","Egina in traghetto","Delfi"]],
 ["Amsterdam","Paesi Bassi",82,118,40,"2h 05m","amsterdam,canal",["Canali e centro storico","Museo Van Gogh","Rijksmuseum","Quartiere Jordaan","Mercato dei fiori","Zaanse Schans e mulini","Keukenhof"]],
-["Berlino","Germania",78,90,36,"2h 00m","berlin,gate",["Porta di Brandeburgo","Muro di Berlino","Isola dei Musei","Alexanderplatz","Reichstag","Potsdam","Charlottenburg"]],
-["Dubai","Emirati Arabi",210,140,48,"5h 50m","dubai,skyline",["Burj Khalifa","Dubai Mall e fontane","Palm Jumeirah","Safari nel deserto","Dubai Marina","Mercati dell'oro e delle spezie","Abu Dhabi"]],
-["New York","Stati Uniti",320,190,55,"8h 40m","newyork,skyline",["Times Square","Statua della Libertà","Central Park","Empire State Building","Brooklyn Bridge","MoMA","Harlem e gospel"]],
-["Tokyo","Giappone",430,120,50,"12h 30m","tokyo,shibuya",["Shibuya e incrocio famoso","Tempio Sensō-ji ad Asakusa","Shinjuku","Meiji Jingu e Harajuku","Akihabara","Monte Fuji","Kamakura"]]
-];
-const NOMI_HOTEL=["Grand Hotel Aurelia","Hotel Imperial Palace","The Golden Crown","Hotel Bellevue","Palazzo Reale Hotel","Hotel Miramare","The Royal Garden","Hotel Continental"];
-const RECENSORI=["Giulia M.","Marco T.","Sofia R.","Alessandro P.","Chiara B.","Lorenzo F.","Martina D.","Davide S."];
-const TESTI_REC=["Camera pulitissima e letto comodissimo. Colazione abbondante, personale gentile. Ci tornerei subito.","Posizione perfetta, si gira tutto a piedi. La sera è tranquillo e si dorme benissimo.","Hotel elegante, curato in ogni dettaglio. La colazione vale da sola il prezzo.","Personale disponibile per qualsiasi cosa, ci hanno anche consigliato dove mangiare.","Bagno moderno, doccia fantastica. Unico neo: l'ascensore un po' lento.","Rapporto qualità prezzo ottimo. Camera spaziosa e vista bellissima.","Tutto perfetto dal check-in alla partenza. Consigliatissimo per le coppie.","Pulizia impeccabile ogni giorno. Vicino ai mezzi e ai ristoranti migliori."];
-const $=id=>document.getElementById(id);
-let persone=2,ultime=[];
-CITTA.forEach(c=>$("citta").innerHTML+=`<option value="${c[0]}">`);
-for(let i=2;i<=14;i++)$("notti").innerHTML+=`<option ${i===4?"selected":""}>${i}</option>`;
-const d0=new Date();d0.setDate(d0.getDate()+30);
-$("data").value=d0.toISOString().slice(0,10);
-$("data").min=new Date().toISOString().slice(0,10);
-$("meno").onclick=()=>{persone=Math.max(1,persone-1);$("persone").textContent=persone;};
-$("piu").onclick=()=>{persone=Math.min(10,persone+1);$("persone").textContent=persone;};
-function hash(s){let h=0;for(const c of s.toLowerCase())h=(h*31+c.charCodeAt(0))%100000;return h;}
-function fmt(d){return d.toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"long",year:"numeric"});}
-function foto(parole,w,h,seed){return "https://loremflickr.com/"+w+"/"+h+"/"+encodeURIComponent(parole)+"?lock="+seed;}
-function creaCitta(nome){
-const t=CITTA.find(c=>c[0].toLowerCase()===nome.toLowerCase());
-if(t)return{nome:t[0],paese:t[1],volo:t[2],hotel:t[3],auto:t[4],durata:t[5],parole:t[6],visite:t[7]};
-const h=hash(nome),nomeOk=nome.charAt(0).toUpperCase()+nome.slice(1);
-return{nome:nomeOk,paese:"Destinazione su misura",volo:60+(h%380),hotel:55+(h%110),auto:26+(h%28),durata:(1+(h%9))+"h "+String(5+(h%50)).padStart(2,"0")+"m",parole:nomeOk.toLowerCase()+",travel",
-visite:["Centro storico di "+nomeOk+" e piazza principale","Museo più famoso di "+nomeOk,"Mercato locale e cucina tipica","Quartiere più bello da girare a piedi","Punto panoramico al tramonto","Gita fuori città nei dintorni","Shopping e souvenir tipici"]};
-}
-function recensioniHotel(seed){
-let out=[];
-for(let i=0;i<5;i++){
-const n=RECENSORI[(seed+i*3)%RECENSORI.length];
-const voto=(8+((seed+i*7)%20)/10).toFixed(1);
-out.push({nome:n,voto:voto,testo:TESTI_REC[(seed+i*5)%TESTI_REC.length]});
-}
-return out;
-}
-function cerca(){
-const partenza=$("partenza").value,notti=+$("notti").value,budget=+$("budget").value||999999,tipo=$("tipo").value,stelle=+$("stelle").value;
-const molt={3:0.72,4:1,5:1.65}[stelle];
-const scritta=$("dest").value.trim();
-const basi=scritta?[creaCitta(scritta)]:CITTA.map(c=>creaCitta(c[0]));
-const dataP=new Date($("data").value+"T12:00:00");
-const dataR=new Date(dataP);dataR.setDate(dataR.getDate()+notti);
-const stanze=Math.ceil(persone/2);
-let lista=basi.map(d=>{
-const h=hash(d.nome+partenza+stelle);
-const f=(hh,mm)=>String(hh).padStart(2,"0")+":"+String(mm).padStart(2,"0");
-const andata=f(6+(h%10),(h*7)%60),ritorno=f(15+(h%7),(h*11)%60);
-const prezzoNotte=Math.round(d.hotel*molt);
-const cVolo=tipo==="hotel"?0:d.volo*2*persone;
-const cBag=tipo==="hotel"?0:24*2*persone;
-const cHotel=tipo==="volo"?0:prezzoNotte*notti*stanze;
-const tassa=tipo==="volo"?0:3*notti*persone;
-const cAuto=tipo==="pacchetto"?d.auto*notti:0;
-const totale=cVolo+cBag+cHotel+tassa+cAuto;
-const sky=Math.round(totale*(1.07+(h%8)/100));
-const book=Math.round(totale*(1.10+(h%10)/100));
-const exp=Math.round(totale*(1.13+(h%12)/100));
-const rec=recensioniHotel(h);
-const votoMedio=(rec.reduce((s,r)=>s+parseFloat(r.voto),0)/rec.length).toFixed(1);
-return{...d,partenza,notti,stanze,stelle,prezzoNotte,dataP,dataR,andata,ritorno,cVolo,cBag,cHotel,tassa,cAuto,totale,sky,book,exp,risparmio:Math.max(sky,book,exp)-totale,aPersona:Math.round(totale/persone),hotelNome:NOMI_HOTEL[h%NOMI_HOTEL.length]+" "+d.nome,rec,votoMedio,seed:h};
-});
-const ord=$("ordine").value;
-lista.sort((a,b)=>ord==="prezzo"?a.totale-b.totale:ord==="risparmio"?b.risparmio-a.risparmio:b.votoMedio-a.votoMedio);
-ultime=lista;
-$("titoloRis").textContent=lista.length+(lista.length===1?" viaggio":" viaggi")+" da "+partenza+" · "+persone+(persone===1?" persona":" persone")+" · "+notti+" notti · hotel "+stelle+" stelle";
-$("lista").innerHTML=lista.map((d,i)=>`
-<article class="card ${i===0?"top":""}">
-<img class="foto" src="${foto(d.parole,1000,500,d.seed)}" alt="Foto di ${d.nome}" loading="lazy">
-<span class="badge">${d.paese}</span>
-${i===0?'<span class="badge b-oro">★ Miglior prezzo</span>':""}
-<span class="badge ${d.totale<=budget?"b-ok":"b-no"}">${d.totale<=budget?"✓ Dentro il budget":"✗ Sopra il budget di "+(d.totale-budget)+" €"}</span>
-<div class="corpo">
-<div>
-<h3 class="titolo">${d.nome}</h3>
-<p class="riga">📅 ${fmt(d.dataP)} → ${fmt(d.dataR)} (${d.notti} notti)</p>
-${d.cVolo?`<div class="volo">✈️ <strong>Andata:</strong> ${d.partenza} ${d.andata} → ${d.nome} (diretto, ${d.durata})<br>✈️ <strong>Ritorno:</strong> ${d.nome} ${d.ritorno} → ${d.partenza} (diretto, ${d.durata})</div>`:""}
-${d.cHotel?`<div class="hotel"><img src="${foto("luxury,hotel,room",400,300,d.seed+7)}" alt="Foto hotel" loading="lazy"><div><strong>${d.hotelNome}</strong><br><span class="stelle">${"★".repeat(d.stelle)}</span> <span class="voto">${d.votoMedio}</span> <span class="piccolo">${d.rec.length*137} recensioni</span><br><span class="piccolo">${d.stanze} ${d.stanze===1?"camera":"camere"} · colazione inclusa · ${d.prezzoNotte} € a notte</span></div></div>`:""}
-${d.cAuto?`<p class="riga">🚗 Auto a noleggio per ${d.notti} giorni, ritiro in aeroporto</p>`:""}
-<div class="confronto">
-<strong>Confronto prezzi, stesso viaggio:</strong>
-<div><span>Skyscanner</span><span>${d.sky} €</span></div>
-<div><span>Booking.com</span><span>${d.book} €</span></div>
-<div><span>Expedia</span><span>${d.exp} €</span></div>
-<div class="noi"><span>PartiFacile</span><span>${d.totale} €</span></div>
-<div><span class="risparmio">Risparmi ${d.risparmio} €</span><span class="piccolo">rispetto al più caro</span></div>
-</div>
-<p class="riga">🗺️ Da vedere: ${d.visite.slice(0,3).join(" · ")}</p>
-</div>
-<div class="prezzo-box">
-<div class="piccolo">Totale per ${persone} ${persone===1?"persona":"persone"}</div>
-<div class="prezzo">${d.totale} €</div>
-<div class="piccolo">${d.aPersona} € a persona, tutto incluso</div>
-<button class="btn-det" onclick="dettagli(${i})">Foto, recensioni e itinerario</button>
-</div>
-</div>
-</article>`).join("");
-}
-function dettagli(i){
-const d=ultime[i];let righe="";
-if(d.cVolo)righe+=`<tr><td>Voli A/R per ${persone} persone</td><td>${d.cVolo} €</td></tr><tr><td>Bagaglio a mano grande A/R</td><td>${d.cBag} €</td></tr>`;
-if(d.cHotel)righe+=`<tr><td>${d.hotelNome} ${"★".repeat(d.stelle)}, ${d.notti} notti</td><td>${d.cHotel} €</td></tr><tr><td>Tassa di soggiorno</td><td>${d.tassa} €</td></tr>`;
-if(d.cAuto)righe+=`<tr><td>Auto a noleggio ${d.notti} giorni</td><td>${d.cAuto} €</td></tr>`;
-let giorni="";
-for(let g=0;g<=d.notti;g++){
-const data=new Date(d.dataP);data.setDate(data.getDate()+g);
-let cosa;
-if(g===0)cosa=`Volo ${d.partenza} ${d.andata} → ${d.nome}. Arrivo, ${d.cAuto?"ritiro auto":"trasferimento in hotel"}, check-in e prima visita: ${d.visite[0]}.`;
-else if(g===d.notti)cosa=`Colazione, check-out entro le 10:00, volo di ritorno alle ${d.ritorno} per ${d.partenza}.`;
-else cosa=d.visite[g%d.visite.length]+".";
-giorni+=`<p><strong>Giorno ${g+1} (${fmt(data)}):</strong> ${cosa}</p>`;
-}
-$("contenuto").innerHTML=`
-<h2>${d.nome}</h2>
-<div class="galleria">
-<img src="${foto(d.parole,600,400,d.seed+1)}" alt="Foto">
-<img src="${foto(d.parole+",landmark",600,400,d.seed+2)}" alt="Foto">
-<img src="${foto("luxury,hotel,pool",600,400,d.seed+3)}" alt="Foto hotel">
-<img src="${foto("hotel,bedroom",600,400,d.seed+4)}" alt="Camera hotel">
-</div>
-<p>${persone} ${persone===1?"persona":"persone"} · ${fmt(d.dataP)} → ${fmt(d.dataR)}</p>
-${d.cHotel?`<h3>${d.hotelNome} <span class="stelle">${"★".repeat(d.stelle)}</span></h3>
-<p><span class="voto">${d.votoMedio}</span> voto medio su ${d.rec.length*137} recensioni</p>
-${d.rec.map(r=>`<div class="recensione"><span class="nome">${r.nome}</span> <span class="voto">${r.voto}</span><br>${r.testo}</div>`).join("")}`:""}
-<h3>Il conto, voce per voce</h3>
-<table>${righe}<tr><td style="font-size:20px"
+["Berlino","Germania",78,90,36,"2h 00m","berlin,gate",["Porta di Brandeburgo","Muro di Berlino","Isola dei Musei","Alexanderplatz","Reichstag","Potsdam","
