@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViaggiFacili - Offerte, Voli, Hotel e Pacchetti</title>
+<style>
+:root{--blu:#0f4c81;--scuro:#093256;--verde:#1b7f4b;--sfondo:#f4f7fa;--testo:#1c242b;--grigio:#556270;--bordo:#d0dae3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;font-size:19px;line-height:1.5;color:var(--testo);background:var(--sfondo)}
+header{background:linear-gradient(135deg,var(--blu),var(--scuro));color:#fff;padding:28px 20px;text-align:center}
+header h1{margin:0 0 8px;font-size:36px}
+header p{margin:0;font-size:20px}
+.container{max-width:1050px;margin:0 auto;padding:24px 16px 60px}
+.pannello{background:#fff;border:2px solid var(--bordo);border-radius:14px;padding:24px;margin-bottom:28px}
+.pannello h2{margin-top:0;color:var(--blu)}
+.griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:20px}
+label{display:block;font-weight:bold;margin-bottom:6px}
+input,select{width:100%;padding:14px 12px;font-size:18px;border:2px solid var(--bordo);border-radius:10px;background:#fff}
+.extra{display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#eef4fa;padding:14px 18px;border-radius:10px;margin-bottom:22px}
+.check{display:flex;align-items:center;gap:10px;margin:0;cursor:pointer}
+.check input{width:24px;height:24px}
+button{cursor:pointer;border:none;border-radius:10px;font-size:20px;font-weight:bold;padding:16px 24px}
+.bottoni{display:flex;flex-wrap:wrap;gap:14px}
+.btn-cerca{background:var(--verde);color:#fff;flex:1;min-width:240px}
+.btn-reset{background:#e2e8f0}
+.card{background:#fff;border:2px solid var(--bordo);border-radius:14px;padding:22px;margin-bottom:20px}
+.card.migliore{border:3px solid #e0b200;background:#fffdf5}
+.badge{display:inline-block;padding:6px 12px;border-radius:8px;font-size:16px;font-weight:bold;margin:0 8px 12px 0}
+.b-tipo{background:#e0f2fe;color:#0c4a6e}
+.b-oro{background:#fff4cc;color:#5c4400;border:1px solid #e0b200}
+.b-sconto{background:#dcfce7;color:#14532d}
+.corpo{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+@media(max-width:720px){.corpo{grid-template-columns:1fr}}
+.titolo{margin:0 0 8px;font-size:24px;color:var(--scuro)}
+.dettagli{margin:0 0 12px;color:var(--grigio)}
+.visite{background:#f8fafc;border-left:5px solid var(--blu);padding:12px 16px;border-radius:0 8px 8px 0}
+.prezzo-box{text-align:right;min-width:210px}
+@media(max-width:720px){.prezzo-box{text-align:left}}
+.vecchio{text-decoration:line-through;color:#7a8694}
+.prezzo{font-size:32px;font-weight:bold;color:var(--verde)}
+.btn-prenota{margin-top:12px;background:var(--blu);color:#fff;width:100%}
+dialog{max-width:560px;width:92%;border:2px solid var(--blu);border-radius:14px;padding:24px;font-size:19px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.btn-chiudi{background:var(--verde);color:#fff;margin-top:16px;width:100%}
+.vuoto{background:#fff;border:2px dashed var(--bordo);border-radius:14px;padding:32px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>ViaggiFacili</h1>
+<p>Trova voli, hotel e pacchetti completi con auto e idee su cosa visitare, in modo semplice e chiaro</p>
+</header>
+<main class="container">
+<section class="pannello">
+<h2>1. Scegli cosa cerchi</h2>
+<div class="griglia">
+<div><label for="tipo">Cosa vuoi cercare?</label>
+<select id="tipo">
+<option value="tutti">Tutto (Voli, Hotel e Pacchetti)</option>
+<option value="pacchetto">Pacchetto Completo (Volo + Hotel + Auto)</option>
+<option value="volo">Solo Volo</option>
+<option value="hotel">Solo Hotel</option>
+</select></div>
+<div><label for="dest">Dove vuoi andare?</label>
+<select id="dest">
+<option value="tutti">Tutte le destinazioni</option>
+<option value="Roma">Roma (Italia)</option>
+<option value="Palermo">Palermo e Sicilia (Italia)</option>
+<option value="Barcellona">Barcellona (Spagna)</option>
+<option value="Lisbona">Lisbona (Portogallo)</option>
+<option value="Vienna">Vienna (Austria)</option>
+</select></div>
+<div><label for="giorni">Quanti giorni resti?</label>
+<select id="giorni">
+<option value="3">3 giorni (Weekend)</option>
+<option value="5" selected>5 giorni</option>
+<option value="7">7 giorni (Una settimana)</option>
+</select></div>
+<div><label for="persone">Quante persone?</label>
+<select id="persone">
+<option value="1">1 persona</option>
+<option value="2" selected>2 persone</option>
+<option value="4">4 persone</option>
+</select></div>
+</div>
+<div class="extra">
+<label class="check"><input type="checkbox" id="soloSconti"> Mostra solo viaggi con sconto attivo</label>
+<div style="min-width:220px"><label for="ordine">Ordina per:</label>
+<select id="ordine">
+<option value="prezzo">Prezzo più basso prima</option>
+<option value="sconto">Sconto più alto prima</option>
+</select></div>
+</div>
+<div class="bottoni">
+<button class="btn-cerca" id="btnCerca">Trova le offerte migliori</button>
+<button class="btn-reset" id="btnReset">Mostra tutto</button>
+</div>
+</section>
+<h2>Offerte disponibili <span id="conteggio" style="font-size:18px;color:#556270"></span></h2>
+<section id="lista"></section>
+</main>
+<dialog id="modale">
+<h2 style="margin-top:0;color:#0f4c81">Riepilogo offerta scelta</h2>
+<div id="contenutoModale"></div>
+<button class="btn-chiudi" id="btnChiudi">Ho capito, chiudi</button>
+</dialog>
+<script>
+const OFFERTE=[
+{id:1,tipo:"pacchetto",dest:"Roma",titolo:"Roma: Volo A/R + Hotel 4 stelle Centro + Auto",dettagli:"Volo andata/ritorno, colazione in hotel e auto piccola con assicurazione base.",prezzo:390,sconto:25,storico:true,visite:{3:"Colosseo e Fori Imperiali, Fontana di Trevi, Trastevere.",5:"Colosseo, Musei Vaticani, Piazza Navona, Villa Borghese e Castelli Romani in auto.",7:"Roma classica, Ostia Antica, Tivoli e relax sul litorale."}},
+{id:2,tipo:"pacchetto",dest:"Palermo",titolo:"Palermo: Volo A/R + Hotel sul Mare + Auto",dettagli:"Volo, hotel comodo con ascensore e auto per muoverti in libertà.",prezzo:340,sconto:30,storico:true,visite:{3:"Mercato di Ballarò, Quattro Canti, Cattedrale e lungomare.",5:"Centro storico, Monreale, Mondello e Cefalù in auto.",7:"Palermo, Cefalù, Riserva dello Zingaro, Erice e saline."}},
+{id:3,tipo:"volo",dest:"Barcellona",titolo:"Volo Andata e Ritorno per Barcellona",dettagli:"Bagaglio a mano incluso, orari diurni comodi.",prezzo:120,sconto:20,storico:false,visite:{3:"Sagrada Família, Passeig de Gràcia e Barrio Gotico.",5:"Sagrada Família, Park Güell, Boqueria e Montjuïc.",7:"Barcellona completa più Sitges o Montserrat."}},
+{id:4,tipo:"hotel",dest:"Vienna",titolo:"Hotel Centrale a Vienna (Colazione Inclusa)",dettagli:"Stanza tranquilla vicino alla metropolitana, colazione abbondante.",prezzoGiorno:85,sconto:15,storico:false,visite:{3:"Schönbrunn, Ringstrasse e pasticceria storica.",5:"Schönbrunn, Hofburg, Prater e concerto classico.",7:"Vienna culturale, Belvedere, Danubio e valle della Wachau."}},
+{id:5,tipo:"pacchetto",dest:"Lisbona",titolo:"Lisbona: Volo A/R + Hotel + Auto",dettagli:"Volo A/R, hotel ben collegato e auto per le coste vicine.",prezzo:420,sconto:10,storico:false,visite:{3:"Belém, Torre di Belém, Chiado e miradouro.",5:"Belém, Alfama, Sintra e Cabo da Roca in auto.",7:"Lisbona, Sintra, Cascais, costa atlantica e Óbidos."}},
+{id:6,tipo:"hotel",dest:"Roma",titolo:"Hotel vicino Stazione Termini (No Scale)",dettagli:"Accesso senza gradini, colazione inclusa, bus e metro vicini.",prezzoGiorno:75,sconto:0,storico:false,visite:{3:"Santa Maria Maggiore, Fori Imperiali e Pantheon.",5:"Centro storico, San Pietro, Castel Sant'Angelo e parchi.",7:"Musei, mercati, chiese storiche e ville con ritmo rilassato."}}
+];
+const $=id=>document.getElementById(id);
+function prezzi(o,g,p){
+const base=o.prezzoGiorno?o.prezzoGiorno*g*p:o.prezzo*p;
+return{base,finale:Math.round(base*(1-o.sconto/100))};
+}
+function etichetta(t){
+return t==="pacchetto"?"Pacchetto: Volo + Hotel + Auto":t==="volo"?"Solo Volo":"Solo Hotel";
+}
+function mostra(){
+const tipo=$("tipo").value,dest=$("dest").value,g=+$("giorni").value,p=+$("persone").value;
+let lista=OFFERTE.filter(o=>(tipo==="tutti"||o.tipo===tipo)&&(dest==="tutti"||o.dest===dest)&&(!$("soloSconti").checked||o.sconto>0));
+lista=lista.map(o=>({...o,...prezzi(o,g,p)}));
+lista.sort((a,b)=>$("ordine").value==="prezzo"?a.finale-b.finale:b.sconto-a.sconto);
+$("conteggio").textContent="("+lista.length+(lista.length===1?" offerta trovata)":" offerte trovate)");
+if(!lista.length){$("lista").innerHTML='<div class="vuoto"><h3>Nessuna offerta trovata</h3><p>Prova con "Tutte le destinazioni" o togli la spunta sugli sconti.</p></div>';return;}
+const min=Math.min(...lista.map(o=>o.finale));
+$("lista").innerHTML=lista.map(o=>`
+<article class="card ${o.finale===min?"migliore":""}">
+<span class="badge b-tipo">${etichetta(o.tipo)}</span>
+${o.finale===min?'<span class="badge b-oro">★ Prezzo più basso</span>':""}
+${o.storico?'<span class="badge b-oro">★ Miglior prezzo storico</span>':""}
+${o.sconto?`<span class="badge b-sconto">Sconto -${o.sconto}%</span>`:""}
+<div class="corpo">
+<div>
+<h3 class="titolo">${o.titolo}</h3>
+<p class="dettagli">${o.dettagli}</p>
+<div class="visite"><strong>Cosa visitare in ${g} giorni:</strong> ${o.visite[g]}</div>
+</div>
+<div class="prezzo-box">
+${o.sconto?`<div class="vecchio">Era ${o.base} €</div>`:""}
+<div class="prezzo">${o.finale} €</div>
+<div>Totale per ${p} ${p===1?"persona":"persone"} (${g} gg)</div>
+<button class="btn-prenota" onclick="apri(${o.id},${g},${p},${o.finale})">Vedi riepilogo</button>
+</div>
+</div>
+</article>`).join("");
+}
+function apri(id,g,p,totale){
+const o=OFFERTE.find(x=>x.id===id);
+$("contenutoModale").innerHTML=`
+<p><strong>Offerta:</strong> ${o.titolo}</p>
+<p><strong>Durata:</strong> ${g} giorni per ${p} ${p===1?"persona":"persone"}</p>
+<p><strong>Dettagli:</strong> ${o.dettagli}</p>
+<p><strong>Idee di visita:</strong> ${o.visite[g]}</p>
+<p style="font-size:24px;color:#1b7f4b"><strong>Totale stimato: ${totale} €</strong></p>
+<p style="font-size:16px;color:#556270">Versione dimostrativa: per prenotazioni reali serve un fornitore di viaggi e un pagamento sicuro.</p>`;
+$("modale").showModal();
+}
+$("btnCerca").onclick=mostra;
+$("btnReset").onclick=()=>{$("tipo").value="tutti";$("dest").value="tutti";$("giorni").value="5";$("persone").value="2";$("soloSconti").checked=false;$("ordine").value="prezzo";mostra();};
+$("btnChiudi").onclick=()=>$("modale").close();
+mostra();
+</script>
+</body>
+</html>
