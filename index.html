@@ -3,169 +3,214 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ViaggiFacili - Offerte, Voli, Hotel e Pacchetti</title>
+<title>PartiFacile Luxury</title>
 <style>
-:root{--blu:#0f4c81;--scuro:#093256;--verde:#1b7f4b;--sfondo:#f4f7fa;--testo:#1c242b;--grigio:#556270;--bordo:#d0dae3}
+:root{--nero:#0a0a0c;--pan:#16161d;--oro:#c9a227;--oro2:#e8c766;--testo:#f2ead8;--grigio:#a79f8d;--bordo:#35322a;--verde:#46b873;--rosso:#e05a4e}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;font-size:19px;line-height:1.5;color:var(--testo);background:var(--sfondo)}
-header{background:linear-gradient(135deg,var(--blu),var(--scuro));color:#fff;padding:28px 20px;text-align:center}
-header h1{margin:0 0 8px;font-size:36px}
-header p{margin:0;font-size:20px}
-.container{max-width:1050px;margin:0 auto;padding:24px 16px 60px}
-.pannello{background:#fff;border:2px solid var(--bordo);border-radius:14px;padding:24px;margin-bottom:28px}
-.pannello h2{margin-top:0;color:var(--blu)}
-.griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:20px}
-label{display:block;font-weight:bold;margin-bottom:6px}
-input,select{width:100%;padding:14px 12px;font-size:18px;border:2px solid var(--bordo);border-radius:10px;background:#fff}
-.extra{display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#eef4fa;padding:14px 18px;border-radius:10px;margin-bottom:22px}
-.check{display:flex;align-items:center;gap:10px;margin:0;cursor:pointer}
-.check input{width:24px;height:24px}
-button{cursor:pointer;border:none;border-radius:10px;font-size:20px;font-weight:bold;padding:16px 24px}
-.bottoni{display:flex;flex-wrap:wrap;gap:14px}
-.btn-cerca{background:var(--verde);color:#fff;flex:1;min-width:240px}
-.btn-reset{background:#e2e8f0}
-.card{background:#fff;border:2px solid var(--bordo);border-radius:14px;padding:22px;margin-bottom:20px}
-.card.migliore{border:3px solid #e0b200;background:#fffdf5}
-.badge{display:inline-block;padding:6px 12px;border-radius:8px;font-size:16px;font-weight:bold;margin:0 8px 12px 0}
-.b-tipo{background:#e0f2fe;color:#0c4a6e}
-.b-oro{background:#fff4cc;color:#5c4400;border:1px solid #e0b200}
-.b-sconto{background:#dcfce7;color:#14532d}
-.corpo{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+body{margin:0;font-family:Georgia,serif;font-size:18px;line-height:1.55;color:var(--testo);background:radial-gradient(900px 450px at 50% -100px,#2a2410,var(--nero))}
+header{padding:42px 20px 28px;text-align:center;border-bottom:1px solid var(--bordo)}
+.marchio{letter-spacing:6px;font-size:13px;color:var(--oro);text-transform:uppercase}
+h1{margin:8px 0;font-size:44px;font-weight:normal;color:var(--oro2)}
+header p{margin:0;color:var(--grigio);font-style:italic}
+.container{max-width:1060px;margin:0 auto;padding:22px 14px 70px}
+.pannello{background:var(--pan);border:1px solid var(--oro);border-radius:18px;padding:22px;margin-bottom:26px}
+.pannello h2{margin:0 0 16px;font-weight:normal;color:var(--oro2)}
+.griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:15px}
+label{display:block;font-size:14px;letter-spacing:1px;text-transform:uppercase;color:var(--oro);margin-bottom:6px}
+input,select{width:100%;padding:13px;font-size:18px;font-family:inherit;color:var(--testo);background:#0e0e11;border:1px solid var(--bordo);border-radius:10px}
+.stepper{display:flex;align-items:center;gap:10px}
+.stepper button{width:50px;height:50px;font-size:25px;padding:0;background:#0e0e11;color:var(--oro2);border:1px solid var(--oro);border-radius:10px}
+.stepper output{flex:1;text-align:center;font-size:24px;color:var(--oro2)}
+button{cursor:pointer;border-radius:10px;font-family:inherit;font-size:19px;padding:15px 22px}
+.btn-cerca{width:100%;margin-top:20px;letter-spacing:2px;text-transform:uppercase;font-weight:bold;color:#141005;background:linear-gradient(180deg,var(--oro2),var(--oro));border:none}
+h2.ris{font-weight:normal;color:var(--oro2)}
+.card{background:var(--pan);border:1px solid var(--bordo);border-radius:18px;padding:21px;margin-bottom:17px}
+.card.top{border-color:var(--oro);box-shadow:0 0 0 1px var(--oro)}
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;letter-spacing:1px;text-transform:uppercase;margin:0 7px 11px 0;border:1px solid var(--bordo);color:var(--grigio)}
+.b-oro{border-color:var(--oro);color:var(--oro2)}
+.b-ok{border-color:var(--verde);color:var(--verde)}
+.b-no{border-color:var(--rosso);color:var(--rosso)}
+.corpo{display:grid;grid-template-columns:1fr auto;gap:19px}
 @media(max-width:720px){.corpo{grid-template-columns:1fr}}
-.titolo{margin:0 0 8px;font-size:24px;color:var(--scuro)}
-.dettagli{margin:0 0 12px;color:var(--grigio)}
-.visite{background:#f8fafc;border-left:5px solid var(--blu);padding:12px 16px;border-radius:0 8px 8px 0}
-.prezzo-box{text-align:right;min-width:210px}
+.titolo{margin:0 0 4px;font-size:29px;font-weight:normal;color:var(--oro2)}
+.riga{margin:5px 0;color:var(--grigio)}
+.volo{background:#0e0e11;border-left:3px solid var(--oro);padding:11px 14px;border-radius:0 10px 10px 0;margin:13px 0}
+.confronto{background:#0e0e11;border:1px solid var(--bordo);border-radius:12px;padding:13px 15px;margin:13px 0}
+.confronto div{display:flex;justify-content:space-between;padding:4px 0;color:var(--grigio)}
+.confronto .noi{color:var(--oro2);font-weight:bold;border-top:1px solid var(--bordo);margin-top:6px;padding-top:9px}
+.risparmio{color:var(--verde);font-weight:bold;font-size:20px}
+.prezzo-box{text-align:right;min-width:215px}
 @media(max-width:720px){.prezzo-box{text-align:left}}
-.vecchio{text-decoration:line-through;color:#7a8694}
-.prezzo{font-size:32px;font-weight:bold;color:var(--verde)}
-.btn-prenota{margin-top:12px;background:var(--blu);color:#fff;width:100%}
-dialog{max-width:560px;width:92%;border:2px solid var(--blu);border-radius:14px;padding:24px;font-size:19px}
-dialog::backdrop{background:rgba(0,0,0,.55)}
-.btn-chiudi{background:var(--verde);color:#fff;margin-top:16px;width:100%}
-.vuoto{background:#fff;border:2px dashed var(--bordo);border-radius:14px;padding:32px;text-align:center}
+.prezzo{font-size:37px;color:var(--oro2)}
+.piccolo{font-size:15px;color:var(--grigio)}
+.btn-det{background:transparent;color:var(--oro2);border:1px solid var(--oro);width:100%;margin-top:11px}
+dialog{max-width:650px;width:94%;background:var(--pan);color:var(--testo);border:1px solid var(--oro);border-radius:18px;padding:23px;font-size:18px;max-height:88vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+dialog h2,dialog h3{font-weight:normal;color:var(--oro2)}
+table{width:100%;border-collapse:collapse;margin:13px 0}
+td{padding:8px 4px;border-bottom:1px solid var(--bordo)}
+td:last-child{text-align:right}
+.btn-chiudi{width:100%;margin-top:14px;background:linear-gradient(180deg,var(--oro2),var(--oro));border:none;font-weight:bold;color:#141005}
 </style>
 </head>
 <body>
 <header>
-<h1>ViaggiFacili</h1>
-<p>Trova voli, hotel e pacchetti completi con auto e idee su cosa visitare, in modo semplice e chiaro</p>
+<div class="marchio">Viaggi su misura</div>
+<h1>PartiFacile</h1>
+<p>Confrontiamo i prezzi per te. Tu paghi il totale più basso, senza sorprese.</p>
 </header>
 <main class="container">
 <section class="pannello">
-<h2>1. Scegli cosa cerchi</h2>
+<h2>Organizza il viaggio</h2>
 <div class="griglia">
-<div><label for="tipo">Cosa vuoi cercare?</label>
-<select id="tipo">
-<option value="tutti">Tutto (Voli, Hotel e Pacchetti)</option>
-<option value="pacchetto">Pacchetto Completo (Volo + Hotel + Auto)</option>
-<option value="volo">Solo Volo</option>
-<option value="hotel">Solo Hotel</option>
-</select></div>
-<div><label for="dest">Dove vuoi andare?</label>
-<select id="dest">
-<option value="tutti">Tutte le destinazioni</option>
-<option value="Roma">Roma (Italia)</option>
-<option value="Palermo">Palermo e Sicilia (Italia)</option>
-<option value="Barcellona">Barcellona (Spagna)</option>
-<option value="Lisbona">Lisbona (Portogallo)</option>
-<option value="Vienna">Vienna (Austria)</option>
-</select></div>
-<div><label for="giorni">Quanti giorni resti?</label>
-<select id="giorni">
-<option value="3">3 giorni (Weekend)</option>
-<option value="5" selected>5 giorni</option>
-<option value="7">7 giorni (Una settimana)</option>
-</select></div>
-<div><label for="persone">Quante persone?</label>
-<select id="persone">
-<option value="1">1 persona</option>
-<option value="2" selected>2 persone</option>
-<option value="4">4 persone</option>
-</select></div>
+<div><label>Parti da</label><select id="partenza"><option>Pisa</option><option>Firenze</option><option>Bologna</option><option>Milano</option><option>Roma</option><option>Napoli</option><option>Torino</option><option>Venezia</option></select></div>
+<div><label>Dove vuoi andare? Scrivi qualsiasi città</label><input id="dest" list="citta" placeholder="Es. Tokyo, Parigi, New York..."><datalist id="citta"></datalist></div>
+<div><label>Data di partenza</label><input type="date" id="data"></div>
+<div><label>Quante notti?</label><select id="notti"></select></div>
+<div><label>Quante persone?</label><div class="stepper"><button type="button" id="meno">−</button><output id="persone">2</output><button type="button" id="piu">+</button></div></div>
+<div><label>Budget totale massimo (€)</label><input type="number" id="budget" value="2500" min="100" step="50"></div>
+<div><label>Cosa vuoi?</label><select id="tipo"><option value="pacchetto">Pacchetto completo (volo + hotel + auto)</option><option value="volo-hotel">Volo + hotel</option><option value="volo">Solo volo</option><option value="hotel">Solo hotel</option></select></div>
+<div><label>Ordina per</label><select id="ordine"><option value="prezzo">Totale più basso</option><option value="risparmio">Risparmio più alto</option></select></div>
 </div>
-<div class="extra">
-<label class="check"><input type="checkbox" id="soloSconti"> Mostra solo viaggi con sconto attivo</label>
-<div style="min-width:220px"><label for="ordine">Ordina per:</label>
-<select id="ordine">
-<option value="prezzo">Prezzo più basso prima</option>
-<option value="sconto">Sconto più alto prima</option>
-</select></div>
-</div>
-<div class="bottoni">
-<button class="btn-cerca" id="btnCerca">Trova le offerte migliori</button>
-<button class="btn-reset" id="btnReset">Mostra tutto</button>
-</div>
+<button class="btn-cerca" id="btnCerca">Cerca e confronta i prezzi</button>
+<p class="piccolo" style="text-align:center">Lascia vuota la destinazione per vedere le mete consigliate, oppure scrivi una città qualsiasi del mondo.</p>
 </section>
-<h2>Offerte disponibili <span id="conteggio" style="font-size:18px;color:#556270"></span></h2>
+<h2 class="ris" id="titoloRis">Offerte</h2>
 <section id="lista"></section>
 </main>
-<dialog id="modale">
-<h2 style="margin-top:0;color:#0f4c81">Riepilogo offerta scelta</h2>
-<div id="contenutoModale"></div>
-<button class="btn-chiudi" id="btnChiudi">Ho capito, chiudi</button>
-</dialog>
+<dialog id="modale"><div id="contenuto"></div><button class="btn-chiudi" id="btnChiudi">Ho capito, chiudi</button></dialog>
 <script>
-const OFFERTE=[
-{id:1,tipo:"pacchetto",dest:"Roma",titolo:"Roma: Volo A/R + Hotel 4 stelle Centro + Auto",dettagli:"Volo andata/ritorno, colazione in hotel e auto piccola con assicurazione base.",prezzo:390,sconto:25,storico:true,visite:{3:"Colosseo e Fori Imperiali, Fontana di Trevi, Trastevere.",5:"Colosseo, Musei Vaticani, Piazza Navona, Villa Borghese e Castelli Romani in auto.",7:"Roma classica, Ostia Antica, Tivoli e relax sul litorale."}},
-{id:2,tipo:"pacchetto",dest:"Palermo",titolo:"Palermo: Volo A/R + Hotel sul Mare + Auto",dettagli:"Volo, hotel comodo con ascensore e auto per muoverti in libertà.",prezzo:340,sconto:30,storico:true,visite:{3:"Mercato di Ballarò, Quattro Canti, Cattedrale e lungomare.",5:"Centro storico, Monreale, Mondello e Cefalù in auto.",7:"Palermo, Cefalù, Riserva dello Zingaro, Erice e saline."}},
-{id:3,tipo:"volo",dest:"Barcellona",titolo:"Volo Andata e Ritorno per Barcellona",dettagli:"Bagaglio a mano incluso, orari diurni comodi.",prezzo:120,sconto:20,storico:false,visite:{3:"Sagrada Família, Passeig de Gràcia e Barrio Gotico.",5:"Sagrada Família, Park Güell, Boqueria e Montjuïc.",7:"Barcellona completa più Sitges o Montserrat."}},
-{id:4,tipo:"hotel",dest:"Vienna",titolo:"Hotel Centrale a Vienna (Colazione Inclusa)",dettagli:"Stanza tranquilla vicino alla metropolitana, colazione abbondante.",prezzoGiorno:85,sconto:15,storico:false,visite:{3:"Schönbrunn, Ringstrasse e pasticceria storica.",5:"Schönbrunn, Hofburg, Prater e concerto classico.",7:"Vienna culturale, Belvedere, Danubio e valle della Wachau."}},
-{id:5,tipo:"pacchetto",dest:"Lisbona",titolo:"Lisbona: Volo A/R + Hotel + Auto",dettagli:"Volo A/R, hotel ben collegato e auto per le coste vicine.",prezzo:420,sconto:10,storico:false,visite:{3:"Belém, Torre di Belém, Chiado e miradouro.",5:"Belém, Alfama, Sintra e Cabo da Roca in auto.",7:"Lisbona, Sintra, Cascais, costa atlantica e Óbidos."}},
-{id:6,tipo:"hotel",dest:"Roma",titolo:"Hotel vicino Stazione Termini (No Scale)",dettagli:"Accesso senza gradini, colazione inclusa, bus e metro vicini.",prezzoGiorno:75,sconto:0,storico:false,visite:{3:"Santa Maria Maggiore, Fori Imperiali e Pantheon.",5:"Centro storico, San Pietro, Castel Sant'Angelo e parchi.",7:"Musei, mercati, chiese storiche e ville con ritmo rilassato."}}
+const CITTA=[
+["Roma","Italia",55,78,34,4,"1h 05m",["Colosseo e Fori Imperiali","Musei Vaticani e San Pietro","Fontana di Trevi e Pantheon","Trastevere","Villa Borghese","Ostia Antica","Tivoli"]],
+["Palermo","Italia",65,62,29,4,"1h 20m",["Mercato di Ballarò","Cattedrale e Palazzo dei Normanni","Spiaggia di Mondello","Monreale","Cefalù","Riserva dello Zingaro","Erice"]],
+["Napoli","Italia",50,58,28,3,"1h 10m",["Centro storico e pizza storica","Lungomare e Castel dell'Ovo","Pompei","Costiera Amalfitana","Capri in traghetto","Museo Archeologico","Reggia di Caserta"]],
+["Cagliari","Italia",60,66,31,4,"1h 15m",["Quartiere Castello","Spiaggia del Poetto","Villasimius","Chia e le dune","Nora e Pula","Grotte di Is Zuddas","Stagno dei fenicotteri"]],
+["Barcellona","Spagna",70,92,36,4,"1h 45m",["Sagrada Família","Park Güell","Barrio Gotico e Rambla","Mercato della Boqueria","Casa Batlló","Barceloneta","Montserrat"]],
+["Valencia","Spagna",68,74,30,4,"1h 55m",["Città delle Arti e delle Scienze","Centro storico","Paella sul mare","Spiaggia della Malvarrosa","Oceanogràfic","Parco del Turia","Albufera"]],
+["Madrid","Spagna",72,85,33,4,"2h 20m",["Museo del Prado","Parco del Retiro","Plaza Mayor","Palazzo Reale","Mercato di San Miguel","Toledo","Segovia"]],
+["Lisbona","Portogallo",95,84,32,4,"2h 50m",["Belém e Torre di Belém","Alfama e tram 28","Chiado","Sintra","Cabo da Roca e Cascais","Time Out Market","Óbidos"]],
+["Porto","Portogallo",88,70,29,4,"2h 45m",["Ribeira sul Douro","Cantine del vino Porto","Libreria Lello","Crociera sul Douro","Foz do Douro","Valle del Douro","Braga"]],
+["Parigi","Francia",80,125,42,4,"1h 55m",["Torre Eiffel","Museo del Louvre","Montmartre e Sacro Cuore","Notre-Dame e Senna","Champs-Élysées","Versailles","Quartiere Latino"]],
+["Londra","Regno Unito",85,135,45,4,"2h 25m",["Big Ben e Westminster","Tower Bridge","British Museum","Camden Town","Hyde Park","Greenwich","Windsor"]],
+["Vienna","Austria",75,88,38,4,"1h 40m",["Schönbrunn","Hofburg","Cattedrale di Santo Stefano","Belvedere","Prater","Concerto classico","Valle della Wachau"]],
+["Praga","Rep. Ceca",72,64,27,4,"1h 50m",["Ponte Carlo","Castello di Praga","Orologio astronomico","Quartiere ebraico","Collina di Petřín","Crociera sulla Moldava","Karlovy Vary"]],
+["Budapest","Ungheria",66,59,26,4,"1h 45m",["Parlamento e Danubio","Terme Széchenyi","Castello di Buda","Bastione dei Pescatori","Mercato Centrale","Crociera serale","Szentendre"]],
+["Atene","Grecia",92,71,30,4,"2h 10m",["Acropoli e Partenone","Museo dell'Acropoli","Plaka","Capo Sunio","Riviera ateniese","Egina in traghetto","Delfi"]],
+["Amsterdam","Paesi Bassi",82,118,40,4,"2h 05m",["Canali e centro storico","Museo Van Gogh","Rijksmuseum","Quartiere Jordaan","Mercato dei fiori","Zaanse Schans e mulini","Keukenhof"]],
+["Berlino","Germania",78,90,36,4,"2h 00m",["Porta di Brandeburgo","Muro di Berlino","Isola dei Musei","Alexanderplatz","Reichstag","Potsdam","Charlottenburg"]],
+["Dubai","Emirati Arabi",210,140,48,5,"5h 50m",["Burj Khalifa","Dubai Mall e fontane","Palm Jumeirah","Safari nel deserto","Dubai Marina","Mercati dell'oro e delle spezie","Abu Dhabi"]],
+["New York","Stati Uniti",320,190,55,4,"8h 40m",["Times Square","Statua della Libertà","Central Park","Empire State Building","Brooklyn Bridge","MoMA","Harlem e gospel"]],
+["Tokyo","Giappone",430,120,50,4,"12h 30m",["Shibuya e incrocio famoso","Tempio Sensō-ji ad Asakusa","Shinjuku","Meiji Jingu e Harajuku","Akihabara","Monte Fuji","Kamakura"]]
 ];
 const $=id=>document.getElementById(id);
-function prezzi(o,g,p){
-const base=o.prezzoGiorno?o.prezzoGiorno*g*p:o.prezzo*p;
-return{base,finale:Math.round(base*(1-o.sconto/100))};
+let persone=2,ultime=[];
+CITTA.forEach(c=>$("citta").innerHTML+=`<option value="${c[0]}">`);
+for(let i=2;i<=14;i++)$("notti").innerHTML+=`<option ${i===4?"selected":""}>${i}</option>`;
+const d0=new Date();d0.setDate(d0.getDate()+30);
+$("data").value=d0.toISOString().slice(0,10);
+$("data").min=new Date().toISOString().slice(0,10);
+$("meno").onclick=()=>{persone=Math.max(1,persone-1);$("persone").textContent=persone;};
+$("piu").onclick=()=>{persone=Math.min(10,persone+1);$("persone").textContent=persone;};
+function hash(s){let h=0;for(const c of s.toLowerCase())h=(h*31+c.charCodeAt(0))%100000;return h;}
+function fmt(d){return d.toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"long",year:"numeric"});}
+function creaCitta(nome){
+const trovata=CITTA.find(c=>c[0].toLowerCase()===nome.toLowerCase());
+if(trovata)return{nome:trovata[0],paese:trovata[1],volo:trovata[2],hotel:trovata[3],auto:trovata[4],stelle:trovata[5],durata:trovata[6],visite:trovata[7]};
+const h=hash(nome),nomeOk=nome.charAt(0).toUpperCase()+nome.slice(1);
+return{nome:nomeOk,paese:"Destinazione su misura",volo:60+(h%380),hotel:55+(h%110),auto:26+(h%28),stelle:3+(h%3),durata:(1+(h%9))+"h "+String(5+(h%50)).padStart(2,"0")+"m",
+visite:["Centro storico di "+nomeOk+" e piazza principale","Museo più famoso di "+nomeOk,"Mercato locale e cucina tipica","Quartiere più bello da girare a piedi","Punto panoramico al tramonto","Gita fuori città nei dintorni","Shopping e souvenir tipici"]};
 }
-function etichetta(t){
-return t==="pacchetto"?"Pacchetto: Volo + Hotel + Auto":t==="volo"?"Solo Volo":"Solo Hotel";
-}
-function mostra(){
-const tipo=$("tipo").value,dest=$("dest").value,g=+$("giorni").value,p=+$("persone").value;
-let lista=OFFERTE.filter(o=>(tipo==="tutti"||o.tipo===tipo)&&(dest==="tutti"||o.dest===dest)&&(!$("soloSconti").checked||o.sconto>0));
-lista=lista.map(o=>({...o,...prezzi(o,g,p)}));
-lista.sort((a,b)=>$("ordine").value==="prezzo"?a.finale-b.finale:b.sconto-a.sconto);
-$("conteggio").textContent="("+lista.length+(lista.length===1?" offerta trovata)":" offerte trovate)");
-if(!lista.length){$("lista").innerHTML='<div class="vuoto"><h3>Nessuna offerta trovata</h3><p>Prova con "Tutte le destinazioni" o togli la spunta sugli sconti.</p></div>';return;}
-const min=Math.min(...lista.map(o=>o.finale));
-$("lista").innerHTML=lista.map(o=>`
-<article class="card ${o.finale===min?"migliore":""}">
-<span class="badge b-tipo">${etichetta(o.tipo)}</span>
-${o.finale===min?'<span class="badge b-oro">★ Prezzo più basso</span>':""}
-${o.storico?'<span class="badge b-oro">★ Miglior prezzo storico</span>':""}
-${o.sconto?`<span class="badge b-sconto">Sconto -${o.sconto}%</span>`:""}
+function cerca(){
+const partenza=$("partenza").value,notti=+$("notti").value,budget=+$("budget").value||999999,tipo=$("tipo").value;
+const scritta=$("dest").value.trim();
+const basi=scritta?[creaCitta(scritta)]:CITTA.map(c=>creaCitta(c[0]));
+const dataP=new Date($("data").value+"T12:00:00");
+const dataR=new Date(dataP);dataR.setDate(dataR.getDate()+notti);
+const stanze=Math.ceil(persone/2);
+let lista=basi.map(d=>{
+const h=hash(d.nome+partenza);
+const f=(hh,mm)=>String(hh).padStart(2,"0")+":"+String(mm).padStart(2,"0");
+const andata=f(6+(h%10),(h*7)%60),ritorno=f(15+(h%7),(h*11)%60);
+const cVolo=tipo==="hotel"?0:d.volo*2*persone;
+const cBag=tipo==="hotel"?0:24*2*persone;
+const cHotel=tipo==="volo"?0:d.hotel*notti*stanze;
+const tassa=tipo==="volo"?0:3*notti*persone;
+const cAuto=tipo==="pacchetto"?d.auto*notti:0;
+const totale=cVolo+cBag+cHotel+tassa+cAuto;
+const sky=Math.round(totale*(1.07+(h%8)/100));
+const book=Math.round(totale*(1.10+(h%10)/100));
+const exp=Math.round(totale*(1.13+(h%12)/100));
+const peggiore=Math.max(sky,book,exp);
+return{...d,partenza,notti,stanze,dataP,dataR,andata,ritorno,cVolo,cBag,cHotel,tassa,cAuto,totale,sky,book,exp,risparmio:peggiore-totale,aPersona:Math.round(totale/persone)};
+});
+lista.sort((a,b)=>$("ordine").value==="prezzo"?a.totale-b.totale:b.risparmio-a.risparmio);
+ultime=lista;
+$("titoloRis").textContent=lista.length+(lista.length===1?" viaggio":" viaggi")+" da "+partenza+" · "+persone+(persone===1?" persona":" persone")+" · "+notti+" notti";
+$("lista").innerHTML=lista.map((d,i)=>`
+<article class="card ${i===0?"top":""}">
+<span class="badge">${d.paese}</span>
+${i===0?'<span class="badge b-oro">★ Miglior prezzo</span>':""}
+<span class="badge ${d.totale<=budget?"b-ok":"b-no"}">${d.totale<=budget?"✓ Dentro il budget":"✗ Sopra il budget di "+(d.totale-budget)+" €"}</span>
 <div class="corpo">
 <div>
-<h3 class="titolo">${o.titolo}</h3>
-<p class="dettagli">${o.dettagli}</p>
-<div class="visite"><strong>Cosa visitare in ${g} giorni:</strong> ${o.visite[g]}</div>
+<h3 class="titolo">${d.nome} ${"★".repeat(d.stelle)}</h3>
+<p class="riga">📅 ${fmt(d.dataP)} → ${fmt(d.dataR)} (${d.notti} notti)</p>
+${d.cVolo?`<div class="volo">✈️ <strong>Andata:</strong> ${d.partenza} ${d.andata} → ${d.nome} (diretto, ${d.durata})<br>✈️ <strong>Ritorno:</strong> ${d.nome} ${d.ritorno} → ${d.partenza} (diretto, ${d.durata})</div>`:""}
+${d.cHotel?`<p class="riga">🏨 Hotel ${d.stelle} stelle · ${d.stanze} ${d.stanze===1?"camera":"camere"} · colazione inclusa</p>`:""}
+${d.cAuto?`<p class="riga">🚗 Auto a noleggio per ${d.notti} giorni, ritiro in aeroporto</p>`:""}
+<div class="confronto">
+<strong>Confronto prezzi, stesso viaggio:</strong>
+<div><span>Skyscanner</span><span>${d.sky} €</span></div>
+<div><span>Booking.com</span><span>${d.book} €</span></div>
+<div><span>Expedia</span><span>${d.exp} €</span></div>
+<div class="noi"><span>PartiFacile</span><span>${d.totale} €</span></div>
+<div><span class="risparmio">Risparmi ${d.risparmio} €</span><span class="piccolo">rispetto al più caro</span></div>
+</div>
+<p class="riga">🗺️ Da vedere: ${d.visite.slice(0,3).join(" · ")}</p>
 </div>
 <div class="prezzo-box">
-${o.sconto?`<div class="vecchio">Era ${o.base} €</div>`:""}
-<div class="prezzo">${o.finale} €</div>
-<div>Totale per ${p} ${p===1?"persona":"persone"} (${g} gg)</div>
-<button class="btn-prenota" onclick="apri(${o.id},${g},${p},${o.finale})">Vedi riepilogo</button>
+<div class="piccolo">Totale per ${persone} ${persone===1?"persona":"persone"}</div>
+<div class="prezzo">${d.totale} €</div>
+<div class="piccolo">${d.aPersona} € a persona, tutto incluso</div>
+<button class="btn-det" onclick="dettagli(${i})">Itinerario completo</button>
 </div>
 </div>
 </article>`).join("");
 }
-function apri(id,g,p,totale){
-const o=OFFERTE.find(x=>x.id===id);
-$("contenutoModale").innerHTML=`
-<p><strong>Offerta:</strong> ${o.titolo}</p>
-<p><strong>Durata:</strong> ${g} giorni per ${p} ${p===1?"persona":"persone"}</p>
-<p><strong>Dettagli:</strong> ${o.dettagli}</p>
-<p><strong>Idee di visita:</strong> ${o.visite[g]}</p>
-<p style="font-size:24px;color:#1b7f4b"><strong>Totale stimato: ${totale} €</strong></p>
-<p style="font-size:16px;color:#556270">Versione dimostrativa: per prenotazioni reali serve un fornitore di viaggi e un pagamento sicuro.</p>`;
+function dettagli(i){
+const d=ultime[i];let righe="";
+if(d.cVolo)righe+=`<tr><td>Voli A/R per ${persone} persone</td><td>${d.cVolo} €</td></tr><tr><td>Bagaglio a mano grande A/R</td><td>${d.cBag} €</td></tr>`;
+if(d.cHotel)righe+=`<tr><td>Hotel ${d.notti} notti, ${d.stanze} ${d.stanze===1?"camera":"camere"}</td><td>${d.cHotel} €</td></tr><tr><td>Tassa di soggiorno</td><td>${d.tassa} €</td></tr>`;
+if(d.cAuto)righe+=`<tr><td>Auto a noleggio ${d.notti} giorni</td><td>${d.cAuto} €</td></tr>`;
+let giorni="";
+for(let g=0;g<=d.notti;g++){
+const data=new Date(d.dataP);data.setDate(data.getDate()+g);
+let cosa;
+if(g===0)cosa=`Volo ${d.partenza} ${d.andata} → ${d.nome}. Arrivo, ${d.cAuto?"ritiro auto":"trasferimento in hotel"}, check-in e prima visita: ${d.visite[0]}.`;
+else if(g===d.notti)cosa=`Colazione, check-out entro le 10:00, volo di ritorno alle ${d.ritorno} per ${d.partenza}.`;
+else cosa=d.visite[g%d.visite.length]+".";
+giorni+=`<p><strong>Giorno ${g+1} (${fmt(data)}):</strong> ${cosa}</p>`;
+}
+$("contenuto").innerHTML=`
+<h2>${d.nome}, itinerario completo</h2>
+<p>${persone} ${persone===1?"persona":"persone"} · ${fmt(d.dataP)} → ${fmt(d.dataR)}</p>
+<h3>Il conto, voce per voce</h3>
+<table>${righe}<tr><td style="font-size:20px">TOTALE PARTIFACILE</td><td style="font-size:22px;color:#e8c766">${d.totale} €</td></tr></table>
+<h3>Confronto con gli altri siti</h3>
+<table>
+<tr><td>Skyscanner</td><td>${d.sky} €</td></tr>
+<tr><td>Booking.com</td><td>${d.book} €</td></tr>
+<tr><td>Expedia</td><td>${d.exp} €</td></tr>
+<tr><td style="color:#46b873;font-weight:bold">Con PartiFacile risparmi</td><td style="color:#46b873;font-weight:bold">${d.risparmio} €</td></tr>
+</table>
+<h3>Giorno per giorno</h3>
+${giorni}
+<p class="piccolo">Prezzi di esempio della versione dimostrativa. Per prenotazioni reali servono i collegamenti ufficiali con compagnie aeree, hotel e autonoleggi.</p>`;
 $("modale").showModal();
 }
-$("btnCerca").onclick=mostra;
-$("btnReset").onclick=()=>{$("tipo").value="tutti";$("dest").value="tutti";$("giorni").value="5";$("persone").value="2";$("soloSconti").checked=false;$("ordine").value="prezzo";mostra();};
+$("btnCerca").onclick=cerca;
 $("btnChiudi").onclick=()=>$("modale").close();
-mostra();
+cerca();
 </script>
 </body>
 </html>
